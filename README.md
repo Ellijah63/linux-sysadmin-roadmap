@@ -25,7 +25,7 @@ Tracking daily 1% compounding gains toward enterprise Linux administration, RHCS
 ## 📅 Sprint Logs
 
 * [x] **Day 1: Setup & Initialization** — Booted Rocky Linux 9 VM in VMware Workstation, verified IP/DNS connectivity via `ip addr` and `ping`, configured Git, and initialized repo structure.
-* [x] **Day 2: Interface Discovery** — Audited network devices & profiles using `nmcli connection show`, `nmcli device status`, and `nmcli device show ens160`.
+* [ ] **Day 2: Interface Discovery** — Audited network devices & profiles using `nmcli connection show`, `nmcli device status`, and `nmcli device show ens160`.
 * [ ] **Day 3: Static IP Assignment** — Convert DHCP interface to static configuration via CLI.
 * [ ] **Day 4: DNS & Name Resolution** — Configure `/etc/resolv.conf` and local `/etc/hosts`.
 * [ ] **Day 5: Kernel Routing Tables** — Inspect and manage static kernel routes with `ip route`.
